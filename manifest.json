@@ -1,7 +1,22 @@
 {
-  "generated": "2026-11-28T11:31:48Z",
+  "generated": "2026-11-29T09:15:20Z",
   "live": null,
   "images": [
+    {
+      "url": "gallery/2026-11-28_01_86355f.jpg",
+      "caption": "A yellow throw-up with a small character face works into a string of black blockbusters along the side of a silver auto-carrier with a red road-name logo. The car sits on a tree-lined cut beside a wide river under a heavy overcast sky.",
+      "ts": "2026-11-28T20:16:28Z"
+    },
+    {
+      "url": "gallery/2026-11-28_02_86355f.jpg",
+      "caption": "A long white throw-up with a yellow and orange face character and a small green figure runs low across a silver-slatted auto-rack, with a CSX lettered car at the right edge.",
+      "ts": "2026-11-28T20:15:33Z"
+    },
+    {
+      "url": "gallery/2026-11-28_03_86355f.jpg",
+      "caption": "A white throw-up with a yellow face character and a green figure sits low on a silver-slatted auto-rack lettered 'PHL', the piece spanning much of the lower panel.",
+      "ts": "2026-11-28T20:15:34Z"
+    },
     {
       "url": "gallery/2026-11-27_01_0088b7.jpg",
       "caption": "A TTX intermodal well car, its lower panel covered in a dense, multi-color piece of blocky letters in purple, pink, and green. The car moves across a trestle in front of a wide, grey lake.",
@@ -136,21 +151,6 @@
       "url": "gallery/2026-11-19_03_17414e.jpg",
       "caption": "A multi-color wildstyle piece in blue, white, and green fills the lower left panel of a TTX intermodal well car, with a matching purple and blue throw-up on the right. The car is lettered TTX 675480 and bears a red and blue 'X' logo. The scene is a tree-lined trackside against a hazy lake on an overcast day.",
       "ts": "2026-11-19T19:15:07Z"
-    },
-    {
-      "url": "gallery/2026-11-18_01_023c73.jpg",
-      "caption": "The cream-and-yellow food-themed pictorial piece fills the lower panel of a maroon BNSF boxcar, 485643, the BNSF logo still clean above it. The car sits centered against a grey river and forested far shore, a lone tree to its right.",
-      "ts": "2026-11-18T19:46:53Z"
-    },
-    {
-      "url": "gallery/2026-11-18_02_023c73.jpg",
-      "caption": "A white and green wildstyle piece with a circular emblem and flowing linework covers the side of a BNSF hopper (473456), the white block standing out against the maroon car. The pass runs along a lake with a forested far shore.",
-      "ts": "2026-11-18T19:47:28Z"
-    },
-    {
-      "url": "gallery/2026-11-18_03_18c58a.jpg",
-      "caption": "A tan boxcar displays the same painted gray angular shape with hatched lines and a blue block, a modest pictorial piece on a plain panel.",
-      "ts": "2026-11-18T19:24:26Z"
     }
   ]
 }
