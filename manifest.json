@@ -1,7 +1,22 @@
 {
-  "generated": "2026-11-29T09:15:20Z",
+  "generated": "2026-11-30T09:39:46Z",
   "live": null,
   "images": [
+    {
+      "url": "gallery/2026-11-29_01_580c94.jpg",
+      "caption": "A white circular logo and a row of pale, blocky graffiti letters run along the lower side of a maroon BNSF boxcar. The car sits in the middle of the frame against a grey lake and distant tree line.",
+      "ts": "2026-11-29T17:12:03Z"
+    },
+    {
+      "url": "gallery/2026-11-29_02_580c94.jpg",
+      "caption": "A faded white circular logo and a band of pale graffiti letters sit low on the side of a maroon BNSF boxcar. The car is centered, slightly motion-blurred, against the lake and trees.",
+      "ts": "2026-11-29T17:12:08Z"
+    },
+    {
+      "url": "gallery/2026-11-29_03_5da5ab.jpg",
+      "caption": "A blue and grey throw-up with a bold eye motif fills the lower half of the boxcar side, its painted eyeball and curving shapes giving it a face-like character. A weathered boxcar with a plain light-grey sister car coupled alongside.",
+      "ts": "2026-11-29T21:31:11Z"
+    },
     {
       "url": "gallery/2026-11-28_01_86355f.jpg",
       "caption": "A yellow throw-up with a small character face works into a string of black blockbusters along the side of a silver auto-carrier with a red road-name logo. The car sits on a tree-lined cut beside a wide river under a heavy overcast sky.",
@@ -136,21 +151,6 @@
       "url": "gallery/2026-11-20_03_c16e42.jpg",
       "caption": "A composed multi-color piece in teal, orange and purple covers the lower half of a BNSF hopper (49840x), with stylized lettering and character work worked into the design. The BNSF logo is partly obscured by the paint.",
       "ts": "2026-11-20T22:32:28Z"
-    },
-    {
-      "url": "gallery/2026-11-19_01_0bd28a.jpg",
-      "caption": "A small blue character piece with a stylized face is worked into a patch of white lettering along the lower side of a dark TCIx tank car lettered 250837. The car sits on the near track with a second tank car passing on the far track behind the trees.",
-      "ts": "2026-11-19T17:08:33Z"
-    },
-    {
-      "url": "gallery/2026-11-19_02_17414e.jpg",
-      "caption": "A bold red and white letter piece covers the lower half of a TTX intermodal well car, standing out against the yellow body. A black UTLX tank car follows closely behind on the right.",
-      "ts": "2026-11-19T19:15:09Z"
-    },
-    {
-      "url": "gallery/2026-11-19_03_17414e.jpg",
-      "caption": "A multi-color wildstyle piece in blue, white, and green fills the lower left panel of a TTX intermodal well car, with a matching purple and blue throw-up on the right. The car is lettered TTX 675480 and bears a red and blue 'X' logo. The scene is a tree-lined trackside against a hazy lake on an overcast day.",
-      "ts": "2026-11-19T19:15:07Z"
     }
   ]
 }
